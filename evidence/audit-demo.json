@@ -1,0 +1,103 @@
+{
+  "correct": {
+    "status": "PASS",
+    "computed": {
+      "currency": "AED",
+      "policy": "line-half-up-explicit-bps",
+      "lines": [
+        {
+          "id": "shirt",
+          "gross": 100,
+          "discount": 1,
+          "net": 99,
+          "tax": 5,
+          "final": 104
+        },
+        {
+          "id": "tote",
+          "gross": 100,
+          "discount": 0,
+          "net": 100,
+          "tax": 5,
+          "final": 105
+        }
+      ],
+      "totals": {
+        "gross": 200,
+        "discount": 1,
+        "net": 199,
+        "tax": 10,
+        "final": 209
+      }
+    },
+    "mismatches": []
+  },
+  "hidden-swap": {
+    "status": "MISMATCH",
+    "computed": {
+      "currency": "AED",
+      "policy": "line-half-up-explicit-bps",
+      "lines": [
+        {
+          "id": "shirt",
+          "gross": 100,
+          "discount": 1,
+          "net": 99,
+          "tax": 5,
+          "final": 104
+        },
+        {
+          "id": "tote",
+          "gross": 100,
+          "discount": 0,
+          "net": 100,
+          "tax": 5,
+          "final": 105
+        }
+      ],
+      "totals": {
+        "gross": 200,
+        "discount": 1,
+        "net": 199,
+        "tax": 10,
+        "final": 209
+      }
+    },
+    "mismatches": [
+      {
+        "path": "lines.shirt.discount",
+        "claimed": 0,
+        "expected": 1
+      },
+      {
+        "path": "lines.shirt.net",
+        "claimed": 100,
+        "expected": 99
+      },
+      {
+        "path": "lines.shirt.final",
+        "claimed": 105,
+        "expected": 104
+      },
+      {
+        "path": "lines.tote.discount",
+        "claimed": 1,
+        "expected": 0
+      },
+      {
+        "path": "lines.tote.net",
+        "claimed": 99,
+        "expected": 100
+      },
+      {
+        "path": "lines.tote.final",
+        "claimed": 104,
+        "expected": 105
+      }
+    ]
+  },
+  "missing-rate": {
+    "status": "ABSTAIN",
+    "reason": "shirt taxBps must be an integer in the supported range"
+  }
+}

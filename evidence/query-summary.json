@@ -1,0 +1,26 @@
+[
+  {
+    "guide": "QA-ALLOC-1",
+    "query": "QA-ALLOC-1 proportional discount allocation",
+    "retrievedMarker": true,
+    "receiptId": "qr_3c7d0da6df0045d5a679cc15",
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  {
+    "guide": "QA-TAX-1",
+    "query": "QA-TAX-1 line tax boundary",
+    "retrievedMarker": true,
+    "receiptId": "qr_6f46b8068f734899aed06bc2",
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  {
+    "guide": "QA-RECON-1",
+    "query": "QA-RECON-1 reconciliation abstention",
+    "retrievedMarker": true,
+    "receiptId": "qr_e60c53b0c7f84430874b7d35",
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  }
+]

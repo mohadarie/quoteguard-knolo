@@ -1,0 +1,108 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "b536a822df6cb752851b532fde06f64c0d08f11f4aa3c31477f19b574eb4c6ca",
+    "stateRoot": "sha256-112816dc1cebc116a121b7cb38697f5b56df075903167d9683d26d937b7f7cbc"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_3c7d0da6df0045d5a679cc15",
+    "createdAt": "2026-12-24T17:29:16.239Z",
+    "imageId": "skills",
+    "byteSha256": "b536a822df6cb752851b532fde06f64c0d08f11f4aa3c31477f19b574eb4c6ca",
+    "stateRoot": "sha256-112816dc1cebc116a121b7cb38697f5b56df075903167d9683d26d937b7f7cbc",
+    "query": "QA-ALLOC-1 proportional discount allocation",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 55,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-112816dc1cebc116a121b7cb38697f5b56df075903167d9683d26d937b7f7cbc",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "qa-alloc-1",
+              "phrase": false
+            },
+            {
+              "text": "proportional",
+              "phrase": false
+            },
+            {
+              "text": "discount",
+              "phrase": false
+            },
+            {
+              "text": "allocation",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-229b9f5da67d01aa5cf336d35cd698fc1344daa29d2811287ca929a566c0cb8e",
+      "hits": [
+        {
+          "objectId": "sha256-425c0a8dd74360ed5e55568d55f38b958bcd013f07175e77445c761eb67842e7",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-26351e347e6d60f5bb3f872f5a9a6964977e1934616db1b34918c941ea0d89f1"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-112816dc1cebc116a121b7cb38697f5b56df075903167d9683d26d937b7f7cbc",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-229b9f5da67d01aa5cf336d35cd698fc1344daa29d2811287ca929a566c0cb8e",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-425c0a8dd74360ed5e55568d55f38b958bcd013f07175e77445c761eb67842e7",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-22c235487e1dcd84be90b43517ca0712280e54b3061003a1b464f95520c83ce4"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-425c0a8dd74360ed5e55568d55f38b958bcd013f07175e77445c761eb67842e7",
+        "start": 0,
+        "end": 1336
+      }
+    ]
+  }
+}
