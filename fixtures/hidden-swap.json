@@ -1,0 +1,5 @@
+{
+  "currency":"AED","taxPolicy":"line-half-up-explicit-bps","discountMinor":1,
+  "lines":[{"id":"shirt","quantity":1,"unitMinor":100,"taxBps":500},{"id":"tote","quantity":1,"unitMinor":100,"taxBps":500}],
+  "declared":{"lines":[{"id":"shirt","gross":100,"discount":0,"net":100,"tax":5,"final":105},{"id":"tote","gross":100,"discount":1,"net":99,"tax":5,"final":104}],"totals":{"gross":200,"discount":1,"net":199,"tax":10,"final":209}}
+}

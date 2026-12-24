@@ -1,0 +1,5 @@
+{
+  "currency":"AED","taxPolicy":"line-half-up-explicit-bps","discountMinor":0,
+  "lines":[{"id":"shirt","quantity":1,"unitMinor":100}],
+  "declared":{"lines":[{"id":"shirt","gross":100,"discount":0,"net":100,"tax":5,"final":105}],"totals":{"gross":100,"discount":0,"net":100,"tax":5,"final":105}}
+}
